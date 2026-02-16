@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'SF Pro Text', system-ui, sans-serif;
+  background: linear-gradient(135deg, #0a0e27 0%, #1a1d3a 50%, #2a1a2e 100%);
+  color: #d6e9ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-card {
+  @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur-md shadow-glow;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-dark-bg;
+}
